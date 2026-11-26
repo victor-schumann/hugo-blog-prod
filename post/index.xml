@@ -1,27 +1,17 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Posts on victorschumann</title>
-    <link>https://victorschumann.com/post/</link>
-    <description>Recent content in Posts on victorschumann</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <copyright>© 2024, victorschumann.com</copyright>
-    <lastBuildDate>Sun, 11 May 2025 11:30:00 +0100</lastBuildDate>
-    <atom:link href="https://victorschumann.com/post/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>The Iberian Peninsula Blackout of 2025</title>
-      <link>https://victorschumann.com/post/blackout/</link>
-      <pubDate>Sun, 11 May 2025 11:30:00 +0100</pubDate>
-      <guid>https://victorschumann.com/post/blackout/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout&#34;&gt;Wikipedia Article&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;1130-west&#34;&gt;11:30 WEST&lt;/h2&gt;&#xA;&lt;p&gt;I was finishing a few quality checks when the lights went out. It had happened a couple of times that month due to some repairs at the office, so we got back to work with cellphone data for some time. A few minutes later, though, the gossip began.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Porto and Lisbon are without light as well.&lt;/li&gt;&#xA;&lt;li&gt;Have you heard about it? Airports and hospitals in Porto are already using emergency power.&lt;/li&gt;&#xA;&lt;li&gt;So it was entire Portugal?&lt;/li&gt;&#xA;&lt;li&gt;I heard Spain is also in the dark.&lt;/li&gt;&#xA;&lt;li&gt;Seems like people in Greece are going through it as well.&lt;/li&gt;&#xA;&lt;li&gt;I heard they gonna make us work until the laptop batteries run out.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;After a while, mobile internet of a couple providers (mine included) went out too, which was absurd and made no sense to me. Everything was unreal, how come in 2025 such a thing happens in Europe of all places? And the news are reporting, no cause known. In 2025, no cause known? We know everything that goes on, but we do not know this? It still makes no sense to me.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How to Create a Hugo Blog Using GitHub</title>
-      <link>https://victorschumann.com/post/create-hugo-blog/</link>
-      <pubDate>Sun, 01 Sep 2024 15:05:36 +0100</pubDate>
-      <guid>https://victorschumann.com/post/create-hugo-blog/</guid>
-      <description>&lt;p&gt;I am a professional developer, but I believe you do not need to be one to build a blog with some code. There are many tools out there that (usually with a fee) allow us to create websites without programming, and it is okay to use them.&lt;/p&gt;&#xA;&lt;p&gt;However, if you, like me, just want a simple blog that you&amp;rsquo;d like to have control over, likes to code you can go with this approach.&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Posts on victorschumann</title><link>https://victorschumann.com/post/</link><description>Recent content in Posts on victorschumann</description><generator>Hugo</generator><language>en</language><copyright>© 2024, victorschumann.com</copyright><lastBuildDate>Sun, 01 Nov 2026 21:12:22 +0000</lastBuildDate><atom:link href="https://victorschumann.com/post/index.xml" rel="self" type="application/rss+xml"/><item><title>Ads are immoral (?), social media algorithms are immoral (!)</title><link>https://victorschumann.com/post/ads-are-immoral-social-media-algorithms/</link><pubDate>Sun, 01 Nov 2026 21:12:22 +0000</pubDate><guid>https://victorschumann.com/post/ads-are-immoral-social-media-algorithms/</guid><description>&lt;p&gt;Since I was a child, I hated advertising. To me, it only existed to interrupt the cartoons on TV Globinho or the movies on Temperatura Máxima. Then I started growing up and paying attention to the ads, and some were even fun. But I always thought it was uncanny to see presenters and actors selling things they clearly didn’t use, live by, or necessarily support (&lt;em&gt;child discovers acting, oh no&lt;/em&gt;). I still think it’s weird. But a world where content creators, actors, and presenters only advertise things they believe in is impossible. It’s like reading and consuming content only from entities we consider holy or immaculate, a herculean effort and not very realistic in the best of scenarios. So what we’re left with is creators reading scripts written by corporations to pay the bills, at some point in their careers. And I don’t think it’s right to point fingers at these people; most of us have to pay rent.&lt;/p&gt;</description></item><item><title>Places as Sustenance</title><link>https://victorschumann.com/post/places-as-sustenance/</link><pubDate>Thu, 07 Aug 2025 13:38:39 +0000</pubDate><guid>https://victorschumann.com/post/places-as-sustenance/</guid><description>&lt;p&gt;I always liked moving to a new city. Changing environments, seeing what happens when I put this whole complexity of me somewhere else, like a very non-rigorous scientific experiment. Sometimes it worked out, most of the time it did not, always there was change.&lt;/p&gt;
+&lt;h2 id="bye-mom-bye-dad-im-flying-south"&gt;Bye mom, bye dad, I’m flying south&lt;/h2&gt;
+&lt;p&gt;&lt;img src="places-as-sustenance-1.jpeg" alt="Surfist on beach in sunrise, Praia Mole, Florianópolis, Brazil, 2025"&gt;
+&lt;em&gt;praia mole, sunrise&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;When I applied for the National High School Exam (ENEM) in Brazil, I saw in it an opportunity to vanish away from my state 2000 km to the South. And so I went, to a new world of adulthood, frustration, challenge, and awful, awful homemade meals. But to a new place, and I was excited on how this new place would change me.&lt;/p&gt;</description></item><item><title>The Iberian Peninsula Blackout of 2025</title><link>https://victorschumann.com/post/blackout/</link><pubDate>Sun, 11 May 2025 11:30:00 +0100</pubDate><guid>https://victorschumann.com/post/blackout/</guid><description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/2025_Iberian_Peninsula_blackout" target="_blank" rel="noopener"&gt;Wikipedia Article&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="1130-west"&gt;11:30 WEST&lt;/h2&gt;
+&lt;p&gt;I was finishing a few quality checks when the lights went out. It had happened a couple of times that month due to some repairs at the office, so we got back to work with cellphone data for some time. A few minutes later, though, the gossip began.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Porto and Lisbon are without light as well.&lt;/li&gt;
+&lt;li&gt;Have you heard about it? Airports and hospitals in Porto are already using emergency power.&lt;/li&gt;
+&lt;li&gt;So it was entire Portugal?&lt;/li&gt;
+&lt;li&gt;I heard Spain is also in the dark.&lt;/li&gt;
+&lt;li&gt;Seems like people in Greece are going through it as well.&lt;/li&gt;
+&lt;li&gt;I heard they gonna make us work until the laptop batteries run out.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;After a while, mobile internet of a couple providers (mine included) went out too, which was absurd and made no sense to me. Everything was unreal, how come in 2025 such a thing happens in Europe of all places? And the news are reporting, no cause known. In 2025, no cause known? We know everything that goes on, but we do not know this? It still makes no sense to me.&lt;/p&gt;</description></item><item><title>How to Create a Hugo Blog Using GitHub</title><link>https://victorschumann.com/post/create-hugo-blog/</link><pubDate>Sun, 01 Sep 2024 15:05:36 +0100</pubDate><guid>https://victorschumann.com/post/create-hugo-blog/</guid><description>&lt;p&gt;I am a professional developer, but I believe you do not need to be one to build a blog with some code. There are many tools out there that (usually with a fee) allow us to create websites without programming, and it is okay to use them.&lt;/p&gt;
+&lt;p&gt;However, if you, like me, just want a simple blog that you&amp;rsquo;d like to have control over, likes to code you can go with this approach.&lt;/p&gt;</description></item></channel></rss>
